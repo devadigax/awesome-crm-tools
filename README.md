@@ -20,6 +20,7 @@ Stay organized, close more deals, and build better relationships!
 - [SuiteCRM](https://suitecrm.com/) - Powerful open-source alternative to Salesforce.
 - [EspoCRM](https://www.espocrm.com/) - CRM with sales automation, marketing, and project management features.
 - [YetiForce](https://yetiforce.com/) - A highly customizable open-source CRM system.
+- [Mautic](https://www.mautic.org) - Open-source marketing automation platform that helps with lead capture, segmentation, campaigns, and customer journeys.
 
 ## Cloud-Based CRM
 - [HubSpot CRM](https://www.hubspot.com/products/crm) - Popular free CRM with sales, marketing, and service tools.
