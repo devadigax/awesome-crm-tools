@@ -25,6 +25,7 @@ Stay organized, close more deals, and build better relationships!
 - [HubSpot CRM](https://www.hubspot.com/products/crm) - Popular free CRM with sales, marketing, and service tools.
 - [Zoho CRM](https://www.zoho.com/crm/) - Flexible cloud CRM with extensive integrations.
 - [Pipedrive](https://www.pipedrive.com/) - Sales-focused CRM that's simple and intuitive.
+- [Lead Scorer MCP](https://lead-scorer.com/mcp-server) - Hosted CRM connector for following market conversations, planning content, qualifying prospects and tracking deals in an AI assistant.
 
 ## Enterprise CRM
 - [Salesforce](https://www.salesforce.com/) - Industry leader with deep customization and enterprise-grade solutions.
