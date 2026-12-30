@@ -26,6 +26,7 @@ Stay organized, close more deals, and build better relationships!
 - [Zoho CRM](https://www.zoho.com/crm/) - Flexible cloud CRM with extensive integrations.
 - [Pipedrive](https://www.pipedrive.com/) - Sales-focused CRM that's simple and intuitive.
 - [Lead Scorer MCP](https://lead-scorer.com/mcp-server) - Track prospects and deals from an AI assistant through an MCP connector.
+- [Leadsets](https://www.leadsets.ai) - Unlimited B2B contact and company data API and remote MCP server for AI agents, starting from $29/mo.
 
 ## Enterprise CRM
 - [Salesforce](https://www.salesforce.com/) - Industry leader with deep customization and enterprise-grade solutions.
