@@ -17,6 +17,7 @@ Stay organized, close more deals, and build better relationships!
 ---
 
 ## Open-Source CRM
+- [obop](https://obop.dev/) - Self-hosted CRM with a Kanban sales pipeline, quotes and invoicing.
 - [SuiteCRM](https://suitecrm.com/) - Powerful open-source alternative to Salesforce.
 - [EspoCRM](https://www.espocrm.com/) - CRM with sales automation, marketing, and project management features.
 - [YetiForce](https://yetiforce.com/) - A highly customizable open-source CRM system.
